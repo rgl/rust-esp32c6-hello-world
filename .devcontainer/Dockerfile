@@ -7,21 +7,21 @@ ARG RUSTUP_INIT_VERSION='1.28.2'
 
 # see https://github.com/cargo-bins/cargo-binstall/releases
 # renovate: datasource=github-releases depName=cargo-bins/cargo-binstall
-ARG CARGO_BINSTALL_VERSION='1.16.6'
+ARG CARGO_BINSTALL_VERSION='1.16.7'
 
 # see https://github.com/rust-lang/rust/releases
 # renovate: datasource=github-tags depName=rust-lang/rust
-ARG RUST_VERSION='1.92.0'
+ARG RUST_VERSION='1.93.0'
 
 # see https://crates.io/crates/probe-rs-tools
 # see https://github.com/probe-rs/probe-rs/releases
 # renovate: datasource=github-releases depName=probe-rs/probe-rs
-ARG PROBE_RS_TOOLS_VERSION='0.30.0'
+ARG PROBE_RS_TOOLS_VERSION='0.31.0'
 
 # see https://crates.io/crates/esp-generate
 # see https://github.com/esp-rs/esp-generate/releases
 # renovate: datasource=github-releases depName=esp-rs/esp-generate
-ARG ESP_GENERATE_VERSION='1.1.0'
+ARG ESP_GENERATE_VERSION='1.2.0'
 
 # see https://github.com/devcontainers/images/blob/main/src/base-debian/manifest.json
 # see https://github.com/devcontainers/images/tree/main/src/base-debian/history

@@ -10,7 +10,7 @@ ESP32-C6 uses a 32-bit [RISC-V](https://en.wikipedia.org/wiki/RISC-V) CPU. It im
 
 **NB** Also see https://github.com/rgl/platformio-esp32-arduino-hello-world.
 
-## Usage (Ubuntu 22.04 host)
+## Usage (Ubuntu 24.04 host)
 
 Install the dependencies:
 

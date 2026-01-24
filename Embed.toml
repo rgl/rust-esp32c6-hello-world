@@ -1,4 +1,4 @@
-# see https://github.com/probe-rs/probe-rs/blob/v0.30.0/probe-rs-tools/src/bin/probe-rs/cmd/cargo_embed/config/default.toml.
+# see https://github.com/probe-rs/probe-rs/blob/v0.31.0/probe-rs-tools/src/bin/probe-rs/cmd/cargo_embed/config/default.toml.
 
 [default.probe]
 protocol = "Jtag"
