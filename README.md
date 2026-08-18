@@ -78,11 +78,13 @@ Show information about the debug probe:
 
 ```bash
 probe-rs info --protocol jtag
+probe-rs info --protocol jtag --verbose
 ```
 
 You should see something alike:
 
 ```
+Detected chip: esp32c6
 RISC-V Chip:
   IDCODE: 000000dc25
     Version:      0
