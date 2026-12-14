@@ -122,7 +122,7 @@ probe-rs attach target/riscv32imac-unknown-none-elf/release/rust-esp32c6-hello-w
 ```bash
 esp-generate \
   --headless \
-  --chip esp32c6 \
+  --option esp32c6 \
   --option alloc \
   --option unstable-hal \
   --option embassy \

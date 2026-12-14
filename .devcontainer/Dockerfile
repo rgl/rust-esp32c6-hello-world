@@ -1,17 +1,17 @@
-# syntax=docker.io/docker/dockerfile:1.26
+# syntax=docker.io/docker/dockerfile:1.29
 # shellcheck shell=bash
 
 # see https://github.com/rust-lang/rustup/tags/
 # renovate: datasource=github-tags depName=rust-lang/rustup
-ARG RUSTUP_INIT_VERSION='1.29.0'
+ARG RUSTUP_INIT_VERSION='1.29.3'
 
 # see https://github.com/cargo-bins/cargo-binstall/releases
 # renovate: datasource=github-releases depName=cargo-bins/cargo-binstall
-ARG CARGO_BINSTALL_VERSION='1.21.1'
+ARG CARGO_BINSTALL_VERSION='1.29.0'
 
 # see https://github.com/rust-lang/rust/releases
 # renovate: datasource=github-tags depName=rust-lang/rust
-ARG RUST_VERSION='1.97.1'
+ARG RUST_VERSION='1.100.1'
 
 # see https://crates.io/crates/probe-rs-tools
 # see https://github.com/probe-rs/probe-rs/releases
@@ -21,11 +21,11 @@ ARG PROBE_RS_TOOLS_VERSION='0.32.0'
 # see https://crates.io/crates/esp-generate
 # see https://github.com/esp-rs/esp-generate/releases
 # renovate: datasource=github-releases depName=esp-rs/esp-generate
-ARG ESP_GENERATE_VERSION='1.3.0'
+ARG ESP_GENERATE_VERSION='2.0.0'
 
 # see https://github.com/devcontainers/images/blob/main/src/base-debian/manifest.json
 # see https://github.com/devcontainers/images/tree/main/src/base-debian/history
-FROM mcr.microsoft.com/devcontainers/base:2.1.13-trixie
+FROM mcr.microsoft.com/devcontainers/base:2.2.7-trixie
 
 RUN <<'EOF'
 #!/usr/bin/bash
